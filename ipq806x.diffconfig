@@ -1,0 +1,282 @@
+CONFIG_TARGET_ipq806x=y
+CONFIG_TARGET_ipq806x_generic=y
+CONFIG_TARGET_MULTI_PROFILE=y
+CONFIG_ALL_KMODS=y
+CONFIG_ALL_NONSHARED=y
+CONFIG_DEVEL=y
+CONFIG_TARGET_PER_DEVICE_ROOTFS=y
+CONFIG_AUTOREMOVE=y
+CONFIG_BIND_ENABLE_DOH=y
+# CONFIG_BPF_TOOLCHAIN_BUILD_LLVM is not set
+CONFIG_BPF_TOOLCHAIN_NONE=y
+CONFIG_BUILDBOT=y
+CONFIG_COLLECT_KERNEL_DEBUG=y
+CONFIG_HTOP_LMSENSORS=y
+CONFIG_IB=y
+CONFIG_IB_STANDALONE=y
+CONFIG_JSON_CYCLONEDX_SBOM=y
+# CONFIG_JSON_OVERVIEW_IMAGE_INFO is not set
+CONFIG_KERNEL_BUILD_DOMAIN="buildhost"
+CONFIG_KERNEL_BUILD_USER="builder"
+CONFIG_LIBNCURSES_TERMINFO=""
+CONFIG_MAKE_TOOLCHAIN=y
+CONFIG_OPENSSL_ENGINE=y
+CONFIG_OPENSSL_PREFER_CHACHA_OVER_GCM=y
+CONFIG_OPENSSL_WITH_ASM=y
+CONFIG_OPENSSL_WITH_CHACHA_POLY1305=y
+CONFIG_OPENSSL_WITH_CMS=y
+CONFIG_OPENSSL_WITH_DEPRECATED=y
+CONFIG_OPENSSL_WITH_ERROR_MESSAGES=y
+CONFIG_OPENSSL_WITH_IDEA=y
+CONFIG_OPENSSL_WITH_MDC2=y
+CONFIG_OPENSSL_WITH_PSK=y
+CONFIG_OPENSSL_WITH_SEED=y
+CONFIG_OPENSSL_WITH_SRP=y
+CONFIG_OPENSSL_WITH_TLS13=y
+CONFIG_OPENSSL_WITH_WHIRLPOOL=y
+CONFIG_PACKAGE_ath10k-board-qca9887=m
+CONFIG_PACKAGE_ath10k-board-qca9984=m
+CONFIG_PACKAGE_ath10k-board-qca99x0=m
+CONFIG_PACKAGE_ath10k-firmware-qca9887=m
+CONFIG_PACKAGE_ath10k-firmware-qca9887-ct=m
+CONFIG_PACKAGE_ath10k-firmware-qca9887-ct-full-htt=m
+CONFIG_PACKAGE_ath10k-firmware-qca9984=m
+CONFIG_PACKAGE_ath10k-firmware-qca9984-ct=m
+CONFIG_PACKAGE_ath10k-firmware-qca9984-ct-full-htt=m
+CONFIG_PACKAGE_ath10k-firmware-qca9984-ct-htt=m
+CONFIG_PACKAGE_ath10k-firmware-qca99x0=m
+CONFIG_PACKAGE_ath10k-firmware-qca99x0-ct=m
+CONFIG_PACKAGE_ath10k-firmware-qca99x0-ct-full-htt=m
+CONFIG_PACKAGE_ath10k-firmware-qca99x0-ct-htt=m
+CONFIG_PACKAGE_attendedsysupgrade-common=y
+CONFIG_PACKAGE_bind-dig=m
+CONFIG_PACKAGE_bind-libs=m
+CONFIG_PACKAGE_bridge=m
+CONFIG_PACKAGE_cgi-io=y
+CONFIG_PACKAGE_collectd=m
+CONFIG_PACKAGE_collectd-mod-cpu=m
+CONFIG_PACKAGE_collectd-mod-ethstat=m
+CONFIG_PACKAGE_collectd-mod-interface=m
+CONFIG_PACKAGE_collectd-mod-ipstatistics=m
+CONFIG_PACKAGE_collectd-mod-irq=m
+CONFIG_PACKAGE_collectd-mod-iwinfo=m
+CONFIG_PACKAGE_collectd-mod-load=m
+CONFIG_PACKAGE_collectd-mod-memory=m
+CONFIG_PACKAGE_collectd-mod-network=m
+CONFIG_PACKAGE_collectd-mod-ping=m
+CONFIG_PACKAGE_collectd-mod-rrdtool=m
+CONFIG_PACKAGE_collectd-mod-thermal=m
+CONFIG_PACKAGE_collectd-mod-wireless=m
+CONFIG_PACKAGE_diffutils=m
+CONFIG_PACKAGE_dnsmasq=m
+CONFIG_PACKAGE_ethtool-full=m
+CONFIG_PACKAGE_ethtool-lua=m
+CONFIG_PACKAGE_firewall4=m
+CONFIG_PACKAGE_hostapd-utils=m
+CONFIG_PACKAGE_htop=m
+CONFIG_PACKAGE_i2c-tools=m
+CONFIG_PACKAGE_ip-bridge=m
+CONFIG_PACKAGE_iperf3=m
+CONFIG_PACKAGE_iputils-tracepath=m
+CONFIG_PACKAGE_irqbalance=y
+CONFIG_PACKAGE_iwinfo=m
+CONFIG_PACKAGE_kmod-ata-ahci=m
+CONFIG_PACKAGE_kmod-libphy=y
+CONFIG_PACKAGE_kmod-mdio-netlink=y
+CONFIG_PACKAGE_kmod-ppp=m
+CONFIG_PACKAGE_kmod-pppoe=m
+CONFIG_PACKAGE_kmod-pppox=m
+CONFIG_PACKAGE_kmod-slhc=m
+CONFIG_PACKAGE_libatomic=y
+CONFIG_PACKAGE_libestr=m
+CONFIG_PACKAGE_libevdev=m
+CONFIG_PACKAGE_libfastjson=m
+CONFIG_PACKAGE_libi2c=y
+CONFIG_PACKAGE_libiperf3=y
+CONFIG_PACKAGE_libiwinfo=y
+CONFIG_PACKAGE_libiwinfo-data=y
+CONFIG_PACKAGE_libiwinfo-lua=m
+CONFIG_PACKAGE_libkmod=m
+CONFIG_PACKAGE_libltdl=y
+CONFIG_PACKAGE_liblua=m
+CONFIG_PACKAGE_liblucihttp=y
+CONFIG_PACKAGE_liblucihttp-ucode=y
+CONFIG_PACKAGE_libncurses=m
+CONFIG_PACKAGE_libnghttp2=m
+CONFIG_PACKAGE_libopenssl=m
+CONFIG_PACKAGE_liboping=m
+CONFIG_PACKAGE_libpcap=y
+CONFIG_PACKAGE_libpci=m
+CONFIG_PACKAGE_libpthread=y
+CONFIG_PACKAGE_librrd1=y
+CONFIG_PACKAGE_libubus-lua=m
+CONFIG_PACKAGE_libudev-zero=m
+CONFIG_PACKAGE_liburcu=m
+CONFIG_PACKAGE_libusb-1.0=m
+CONFIG_PACKAGE_libuuid=m
+CONFIG_PACKAGE_libuv=m
+CONFIG_PACKAGE_lua=m
+CONFIG_PACKAGE_lua-bit32=m
+CONFIG_PACKAGE_luabitop=m
+CONFIG_PACKAGE_luasocket=m
+CONFIG_PACKAGE_luci=m
+CONFIG_PACKAGE_luci-app-attendedsysupgrade=m
+CONFIG_PACKAGE_luci-app-firewall=m
+CONFIG_PACKAGE_luci-app-irqbalance=m
+CONFIG_PACKAGE_luci-app-package-manager=m
+CONFIG_PACKAGE_luci-app-statistics=m
+CONFIG_PACKAGE_luci-app-wifihistory=m
+CONFIG_PACKAGE_luci-base=y
+CONFIG_PACKAGE_luci-layer2=m
+CONFIG_PACKAGE_luci-lib-nixio=m
+CONFIG_PACKAGE_luci-lib-uqr=y
+CONFIG_PACKAGE_luci-light=m
+CONFIG_PACKAGE_luci-mod-admin-full=y
+CONFIG_PACKAGE_luci-mod-dashboard=y
+CONFIG_PACKAGE_luci-mod-network=y
+CONFIG_PACKAGE_luci-mod-status=y
+CONFIG_PACKAGE_luci-mod-system=y
+CONFIG_PACKAGE_luci-proto-ipv6=y
+CONFIG_PACKAGE_luci-proto-ppp=m
+CONFIG_PACKAGE_luci-ssl=m
+CONFIG_PACKAGE_luci-theme-bootstrap=y
+CONFIG_PACKAGE_mdio-tools=m
+CONFIG_PACKAGE_mii-tool=m
+CONFIG_PACKAGE_odhcpd-ipv6only=m
+CONFIG_PACKAGE_owut=m
+CONFIG_PACKAGE_pciids=m
+CONFIG_PACKAGE_pciutils=m
+CONFIG_PACKAGE_phytool=m
+CONFIG_PACKAGE_ppp=m
+CONFIG_PACKAGE_ppp-mod-pppoe=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-ethtool=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-hostapd_stations=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-hostapd_ubus_stations=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-hwmon=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-netstat=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-openwrt=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-thermal=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-wifi=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-wifi_stations=m
+CONFIG_PACKAGE_px5g-mbedtls=m
+CONFIG_PACKAGE_rpcd=y
+CONFIG_PACKAGE_rpcd-mod-file=y
+CONFIG_PACKAGE_rpcd-mod-iwinfo=y
+CONFIG_PACKAGE_rpcd-mod-luci=y
+CONFIG_PACKAGE_rpcd-mod-rpcsys=y
+CONFIG_PACKAGE_rpcd-mod-rrdns=y
+CONFIG_PACKAGE_rpcd-mod-ucode=y
+CONFIG_PACKAGE_rrdtool1=y
+CONFIG_PACKAGE_rsyslog=m
+CONFIG_PACKAGE_strace=m
+CONFIG_PACKAGE_tcpdump=m
+CONFIG_PACKAGE_terminfo=m
+CONFIG_PACKAGE_ucode-mod-html=y
+CONFIG_PACKAGE_ucode-mod-log=y
+CONFIG_PACKAGE_ucode-mod-math=y
+CONFIG_PACKAGE_ucode-mod-uclient=m
+CONFIG_PACKAGE_uhttpd=y
+CONFIG_PACKAGE_uhttpd-mod-lua=m
+CONFIG_PACKAGE_uhttpd-mod-ubus=y
+CONFIG_PACKAGE_usbids=m
+CONFIG_PACKAGE_usbutils=m
+CONFIG_PACKAGE_wpad-basic-mbedtls=m
+CONFIG_PACKAGE_wpad-mbedtls=m
+CONFIG_PACKAGE_zlog=m
+CONFIG_REPRODUCIBLE_DEBUG_INFO=y
+CONFIG_SDK=y
+# CONFIG_SIGN_EACH_PACKAGE is not set
+# CONFIG_SIGN_FIRMWARE is not set
+CONFIG_TRACEPATH_LEGACY_SYMLINKS=y
+CONFIG_MODULE_DEFAULT_base-files=m
+CONFIG_MODULE_DEFAULT_ca-bundle=m
+CONFIG_MODULE_DEFAULT_dnsmasq=m
+CONFIG_MODULE_DEFAULT_dropbear=m
+CONFIG_MODULE_DEFAULT_firewall4=m
+CONFIG_MODULE_DEFAULT_fstools=m
+CONFIG_MODULE_DEFAULT_kmod-ata-ahci=m
+CONFIG_MODULE_DEFAULT_kmod-ata-ahci-platform=m
+CONFIG_MODULE_DEFAULT_kmod-ath10k-ct=m
+CONFIG_MODULE_DEFAULT_kmod-gpio-button-hotplug=m
+CONFIG_MODULE_DEFAULT_kmod-leds-gpio=m
+CONFIG_MODULE_DEFAULT_kmod-nft-offload=m
+CONFIG_MODULE_DEFAULT_kmod-phy-qcom-ipq806x-usb=m
+CONFIG_MODULE_DEFAULT_kmod-usb-dwc3-qcom=m
+CONFIG_MODULE_DEFAULT_kmod-usb-ledtrig-usbport=m
+CONFIG_MODULE_DEFAULT_kmod-usb-ohci=m
+CONFIG_MODULE_DEFAULT_kmod-usb2=m
+CONFIG_MODULE_DEFAULT_kmod-usb3=m
+CONFIG_MODULE_DEFAULT_libc=m
+CONFIG_MODULE_DEFAULT_libgcc=m
+CONFIG_MODULE_DEFAULT_libustream-mbedtls=m
+CONFIG_MODULE_DEFAULT_logd=m
+CONFIG_MODULE_DEFAULT_mtd=m
+CONFIG_MODULE_DEFAULT_netifd=m
+CONFIG_MODULE_DEFAULT_nftables=m
+CONFIG_MODULE_DEFAULT_odhcp6c=m
+CONFIG_MODULE_DEFAULT_odhcpd-ipv6only=m
+CONFIG_MODULE_DEFAULT_ppp=m
+CONFIG_MODULE_DEFAULT_ppp-mod-pppoe=m
+CONFIG_MODULE_DEFAULT_procd-ujail=m
+CONFIG_MODULE_DEFAULT_uboot-envtools=m
+CONFIG_MODULE_DEFAULT_uci=m
+CONFIG_MODULE_DEFAULT_uclient-fetch=m
+CONFIG_MODULE_DEFAULT_urandom-seed=m
+CONFIG_MODULE_DEFAULT_urngd=m
+CONFIG_MODULE_DEFAULT_wpad-basic-mbedtls=m
+# CONFIG_PACKAGE_ath10k-board-qca988x is not set
+# CONFIG_PACKAGE_ath10k-firmware-qca988x-ct is not set
+# CONFIG_PACKAGE_e2fsprogs is not set
+CONFIG_PACKAGE_ethtool=m
+CONFIG_PACKAGE_jansson=y
+CONFIG_PACKAGE_kmod-lib-crc-ccitt=y
+CONFIG_PACKAGE_kmod-nft-fib=y
+# CONFIG_PACKAGE_libblkid is not set
+CONFIG_PACKAGE_libbpf=m
+# CONFIG_PACKAGE_libcomerr is not set
+# CONFIG_PACKAGE_libe2p is not set
+CONFIG_PACKAGE_libelf=m
+# CONFIG_PACKAGE_libext2fs is not set
+CONFIG_PACKAGE_libmnl=y
+CONFIG_PACKAGE_libnftnl=y
+# CONFIG_PACKAGE_libsmartcols is not set
+# CONFIG_PACKAGE_libss is not set
+# CONFIG_PACKAGE_losetup is not set
+CONFIG_PACKAGE_nftables-json=y
+CONFIG_PACKAGE_tc-tiny=m
+# CONFIG_TARGET_ALL_PROFILES is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_arris_tr4400-v2 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_aruba_ap-32x is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_askey_rt4230w-rev6 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_asrock_g10 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_buffalo_wxr-2533dhp is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_compex_wpq864 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_edgecore_ecw5410 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_extreme_ap3935 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_fortinet_fap-421e is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_ignitenet_ss-w2-ac2600 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_linksys_e8350-v1 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_linksys_ea7500-v1 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_linksys_ea8500 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_meraki_mr42 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_meraki_mr52 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_meraki_mr53 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_nec_wg2600hp is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_nec_wg2600hp3 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_netgear_d7800 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_netgear_r7500 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_netgear_r7500v2 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_netgear_r7800 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_netgear_xr450 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_netgear_xr500 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_nokia_ac400i is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_qcom_ipq8064-ap148 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_qcom_ipq8064-ap148-legacy is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_qcom_ipq8064-ap161 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_qcom_ipq8064-db149 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_tplink_ad7200 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_tplink_c2600 is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_tplink_vr2600v is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_ubnt_unifi-ac-hd is not set
+# CONFIG_TARGET_DEVICE_ipq806x_generic_DEVICE_zyxel_nbg6817 is not set
