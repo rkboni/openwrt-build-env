@@ -1,0 +1,216 @@
+CONFIG_TARGET_qualcommax=y
+CONFIG_TARGET_qualcommax_ipq807x=y
+CONFIG_TARGET_MULTI_PROFILE=y
+CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_linksys_homewrk=y
+CONFIG_TARGET_DEVICE_PACKAGES_qualcommax_ipq807x_DEVICE_linksys_homewrk=""
+CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_linksys_mx4200v1=y
+CONFIG_TARGET_DEVICE_PACKAGES_qualcommax_ipq807x_DEVICE_linksys_mx4200v1=""
+CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_linksys_mx4200v2=y
+CONFIG_TARGET_DEVICE_PACKAGES_qualcommax_ipq807x_DEVICE_linksys_mx4200v2=""
+CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_linksys_mx4300=y
+CONFIG_TARGET_DEVICE_PACKAGES_qualcommax_ipq807x_DEVICE_linksys_mx4300=""
+CONFIG_ALL_KMODS=y
+CONFIG_ALL_NONSHARED=y
+CONFIG_DEVEL=y
+CONFIG_TARGET_PER_DEVICE_ROOTFS=y
+CONFIG_BIND_ENABLE_DOH=y
+# CONFIG_BPF_TOOLCHAIN_BUILD_LLVM is not set
+CONFIG_BPF_TOOLCHAIN_NONE=y
+CONFIG_BUILDBOT=y
+CONFIG_COLLECT_KERNEL_DEBUG=y
+CONFIG_HTOP_LMSENSORS=y
+CONFIG_IB=y
+CONFIG_IB_STANDALONE=y
+CONFIG_JSON_CYCLONEDX_SBOM=y
+CONFIG_KERNEL_BUILD_DOMAIN="buildhost"
+CONFIG_KERNEL_BUILD_USER="builder"
+CONFIG_LIBNCURSES_TERMINFO=""
+CONFIG_MAKE_TOOLCHAIN=y
+CONFIG_OPENSSL_ENGINE=y
+CONFIG_OPENSSL_WITH_ASM=y
+CONFIG_OPENSSL_WITH_CHACHA_POLY1305=y
+CONFIG_OPENSSL_WITH_CMS=y
+CONFIG_OPENSSL_WITH_DEPRECATED=y
+CONFIG_OPENSSL_WITH_ERROR_MESSAGES=y
+CONFIG_OPENSSL_WITH_IDEA=y
+CONFIG_OPENSSL_WITH_MDC2=y
+CONFIG_OPENSSL_WITH_PSK=y
+CONFIG_OPENSSL_WITH_SEED=y
+CONFIG_OPENSSL_WITH_SRP=y
+CONFIG_OPENSSL_WITH_TLS13=y
+CONFIG_OPENSSL_WITH_WHIRLPOOL=y
+CONFIG_PACKAGE_ath10k-board-qca9887=m
+CONFIG_PACKAGE_ath10k-board-qca9984=m
+CONFIG_PACKAGE_ath10k-firmware-qca9887-ct=m
+CONFIG_PACKAGE_ath10k-firmware-qca9984-ct=m
+CONFIG_PACKAGE_ath11k-firmware-qcn9074=m
+CONFIG_PACKAGE_attendedsysupgrade-common=m
+CONFIG_PACKAGE_bind-dig=m
+CONFIG_PACKAGE_bind-libs=m
+CONFIG_PACKAGE_cgi-io=m
+CONFIG_PACKAGE_collectd=m
+CONFIG_PACKAGE_collectd-mod-cpu=m
+CONFIG_PACKAGE_collectd-mod-ethstat=m
+CONFIG_PACKAGE_collectd-mod-interface=m
+CONFIG_PACKAGE_collectd-mod-ipstatistics=m
+CONFIG_PACKAGE_collectd-mod-irq=m
+CONFIG_PACKAGE_collectd-mod-iwinfo=m
+CONFIG_PACKAGE_collectd-mod-load=m
+CONFIG_PACKAGE_collectd-mod-memory=m
+CONFIG_PACKAGE_collectd-mod-network=m
+CONFIG_PACKAGE_collectd-mod-ping=m
+CONFIG_PACKAGE_collectd-mod-rrdtool=m
+CONFIG_PACKAGE_collectd-mod-thermal=m
+CONFIG_PACKAGE_collectd-mod-wireless=m
+CONFIG_PACKAGE_diffutils=m
+# CONFIG_PACKAGE_ethtool is not set
+CONFIG_PACKAGE_ethtool-full=m
+CONFIG_PACKAGE_ethtool-lua=m
+CONFIG_PACKAGE_f2fs-tools=m
+CONFIG_PACKAGE_f2fsck=m
+CONFIG_PACKAGE_hostapd-utils=m
+CONFIG_PACKAGE_htop=m
+CONFIG_PACKAGE_i2c-tools=m
+CONFIG_PACKAGE_ip-bridge=m
+CONFIG_PACKAGE_iperf3=m
+CONFIG_PACKAGE_iputils-tracepath=m
+CONFIG_PACKAGE_irqbalance=m
+CONFIG_PACKAGE_iwinfo=m
+CONFIG_PACKAGE_kmod-lib-crc-ccitt=m
+CONFIG_PACKAGE_kmod-ppp=m
+CONFIG_PACKAGE_kmod-pppoe=m
+CONFIG_PACKAGE_kmod-pppox=m
+CONFIG_PACKAGE_kmod-slhc=m
+CONFIG_PACKAGE_libestr=m
+CONFIG_PACKAGE_libf2fs=m
+CONFIG_PACKAGE_libfastjson=m
+CONFIG_PACKAGE_libi2c=m
+CONFIG_PACKAGE_libiperf3=m
+CONFIG_PACKAGE_libiwinfo=m
+CONFIG_PACKAGE_libiwinfo-data=m
+CONFIG_PACKAGE_libiwinfo-lua=m
+CONFIG_PACKAGE_libltdl=m
+CONFIG_PACKAGE_liblua=m
+CONFIG_PACKAGE_liblucihttp=m
+CONFIG_PACKAGE_liblucihttp-ucode=m
+CONFIG_PACKAGE_libncurses=m
+CONFIG_PACKAGE_libnghttp2=m
+CONFIG_PACKAGE_libopenssl=m
+CONFIG_PACKAGE_liboping=m
+CONFIG_PACKAGE_libpcap=m
+CONFIG_PACKAGE_librrd1=m
+CONFIG_PACKAGE_libubus-lua=m
+CONFIG_PACKAGE_libudev-zero=m
+CONFIG_PACKAGE_liburcu=m
+CONFIG_PACKAGE_libusb-1.0=m
+CONFIG_PACKAGE_libuv=m
+CONFIG_PACKAGE_lua=m
+CONFIG_PACKAGE_lua-bit32=m
+CONFIG_PACKAGE_luabitop=m
+CONFIG_PACKAGE_luasocket=m
+CONFIG_PACKAGE_luci-app-attendedsysupgrade=m
+CONFIG_PACKAGE_luci-app-firewall=m
+CONFIG_PACKAGE_luci-app-irqbalance=m
+CONFIG_PACKAGE_luci-app-package-manager=m
+CONFIG_PACKAGE_luci-app-statistics=m
+CONFIG_PACKAGE_luci-app-wifihistory=m
+CONFIG_PACKAGE_luci-base=m
+CONFIG_PACKAGE_luci-layer2=m
+CONFIG_PACKAGE_luci-lib-nixio=m
+CONFIG_PACKAGE_luci-lib-uqr=m
+CONFIG_PACKAGE_luci-mod-admin-full=m
+CONFIG_PACKAGE_luci-mod-dashboard=m
+CONFIG_PACKAGE_luci-mod-network=m
+CONFIG_PACKAGE_luci-mod-status=m
+CONFIG_PACKAGE_luci-mod-system=m
+CONFIG_PACKAGE_luci-proto-ipv6=m
+CONFIG_PACKAGE_luci-theme-bootstrap=m
+CONFIG_PACKAGE_mdio-tools=m
+CONFIG_PACKAGE_mkf2fs=m
+CONFIG_PACKAGE_odhcpd-ipv6only=m
+# CONFIG_PACKAGE_openwrt-keyring is not set
+CONFIG_PACKAGE_owut=m
+CONFIG_PACKAGE_pciids=m
+CONFIG_PACKAGE_phytool=m
+CONFIG_PACKAGE_ppp=m
+CONFIG_PACKAGE_ppp-mod-pppoe=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-ethtool=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-hostapd_stations=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-hostapd_ubus_stations=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-hwmon=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-netstat=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-openwrt=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-thermal=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-wifi=m
+CONFIG_PACKAGE_prometheus-node-exporter-lua-wifi_stations=m
+CONFIG_PACKAGE_rpcd=m
+CONFIG_PACKAGE_rpcd-mod-file=m
+CONFIG_PACKAGE_rpcd-mod-iwinfo=m
+CONFIG_PACKAGE_rpcd-mod-luci=m
+CONFIG_PACKAGE_rpcd-mod-rpcsys=m
+CONFIG_PACKAGE_rpcd-mod-rrdns=m
+CONFIG_PACKAGE_rpcd-mod-ucode=m
+CONFIG_PACKAGE_rrdtool1=m
+CONFIG_PACKAGE_rsyslog=m
+CONFIG_PACKAGE_strace=m
+CONFIG_PACKAGE_tcpdump=m
+CONFIG_PACKAGE_terminfo=m
+CONFIG_PACKAGE_ucode-mod-html=m
+CONFIG_PACKAGE_ucode-mod-log=m
+CONFIG_PACKAGE_ucode-mod-uclient=m
+CONFIG_PACKAGE_uhttpd=m
+CONFIG_PACKAGE_uhttpd-mod-lua=m
+CONFIG_PACKAGE_uhttpd-mod-ubus=m
+CONFIG_PACKAGE_usbids=m
+CONFIG_PACKAGE_usbutils=m
+# CONFIG_PACKAGE_usign is not set
+CONFIG_PACKAGE_wifi-chipset-detect=m
+CONFIG_REPRODUCIBLE_DEBUG_INFO=y
+CONFIG_SDK=y
+# CONFIG_SIGNATURE_CHECK is not set
+# CONFIG_SIGNED_PACKAGES is not set
+# CONFIG_SIGN_EACH_PACKAGE is not set
+# CONFIG_SIGN_FIRMWARE is not set
+CONFIG_TRACEPATH_LEGACY_SYMLINKS=y
+CONFIG_PACKAGE_libbpf=m
+CONFIG_PACKAGE_libelf=m
+# CONFIG_TARGET_ALL_PROFILES is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_aliyun_ap8220 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_arcadyan_aw1000 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_asus_rt-ax89x-b1 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_asus_rt-ax89x-b2 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_buffalo_wxr-5950ax12 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_cmcc_rm2-6 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_compex_wpq873 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_dynalink_dl-wrx36 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_edgecore_eap102 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_edimax_cax1800 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_linksys_mx5300 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_linksys_mx8500 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_rax120v2 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_rbr750 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_rbr850 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_rbs750 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_rbs850 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_sxr80 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_sxs80 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_wax218 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_wax620 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_netgear_wax630 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_prpl_haze is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_qnap_301w is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_redmi_ax6 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_spectrum_sax1v1k is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_tcl_linkhub-hh500v is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_tplink_deco-x80-5g is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_tplink_eap620hd-v1 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_tplink_eap660hd-v1 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_xiaomi_ax3600 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_xiaomi_ax9000 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_yuncore_ax880 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_zbtlink_zbt-z800ax is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_zte_mf269 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_zyxel_nbg7815 is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_zyxel_nwa110ax is not set
+# CONFIG_TARGET_DEVICE_qualcommax_ipq807x_DEVICE_zyxel_nwa210ax is not set
